@@ -1,0 +1,20 @@
+# Secrets & environment
+.env
+*.env
+!.env.example
+
+# Media, subtitles, logs, and queue
+temp_raw/
+ready_to_post/
+subs/
+logs/
+urls.txt
+*.mp4
+*.mp3
+*.ass
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

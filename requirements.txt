@@ -1,0 +1,5 @@
+faster-whisper
+google-genai
+yt-dlp
+pysubs2
+python-dotenv
